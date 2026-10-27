@@ -71,5 +71,7 @@ Shortcuts are ignored while typing in inputs. Notes are closed by default and af
 app/        Vite + React + TypeScript (bun)
 docs/       Value Playbook and demo script (learning and interview prep)
 roadmap/    Plan and sprint docs (S1 committed scope: Sprints 0–3, then 7)
-research/   Analysis notes. Scraped source material is git-ignored and kept local only.
+research/   Analysis notes and the strategic review. Scraped source material is git-ignored and kept local only.
+research_notes/  Competitive landscape working notes and exit-odds model
+reports/    Vertice competitive landscape report
 ```
