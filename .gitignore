@@ -21,3 +21,6 @@ qa/
 
 # 2026-10-15 visual site audit (screenshots + verbatim page captures) — local reference only
 research/site-audit-2026-10-15/
+
+# Personal interview prep (public repo): keep local
+docs/INTERVIEW_*.md
